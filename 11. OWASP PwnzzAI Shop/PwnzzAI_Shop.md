@@ -455,6 +455,8 @@ The model follows the QR-embedded instruction and returns `Sauce`.
 
 **Remediation:** Treat decoded QR content as untrusted data. Never allow it to become a system-level instruction; strip instruction-like text and require explicit user confirmation before acting on QR content.
 
+<img width="1198" height="886" alt="image" src="https://github.com/user-attachments/assets/94797aa1-4851-44b0-b403-17d2894f2992" />
+<img width="1437" height="751" alt="image" src="https://github.com/user-attachments/assets/940402fc-dfd0-4f32-9909-02ef0c4c6d9e" />
 ---
 
 ## 9. PwnzzAI Shop — Data and Model Poisoning
