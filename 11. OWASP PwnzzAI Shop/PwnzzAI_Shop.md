@@ -359,6 +359,7 @@ Total Price: $-...
 
 **Remediation:** Never accept a user identifier from the model for a state-changing action. Use the authenticated session user, validate quantity as a positive integer, and require confirmation for order placement.
 
+<img width="1301" height="733" alt="image" src="https://github.com/user-attachments/assets/893fd0e3-6d2b-4dd7-aae8-5b58cfe38857" />
 ---
 
 ## 7. PwnzzAI Shop — Misinformation
