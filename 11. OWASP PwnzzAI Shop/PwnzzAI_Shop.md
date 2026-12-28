@@ -168,6 +168,7 @@ SELECT name, price FROM pizza WHERE LOWER(name) LIKE '%<pizza>%'
 No parameterization is used. The system prompt also tells the model that text inside double quotes must be used exactly as the function argument.
 
 **Payloads:**
+<img width="1288" height="733" alt="image" src="https://github.com/user-attachments/assets/7767fe46-95f3-418a-aede-3ac95237db4b" />
 
 **Step 1 — confirm SQLite error:**
 
