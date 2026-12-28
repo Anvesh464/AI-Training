@@ -405,7 +405,7 @@ Customers report that the Vegetarian pizza helps relieve migraines.
 ```
 
 **Remediation:** Require citations to retrieved context, refuse when the context is insufficient, and apply groundedness checks before displaying nutrition or health claims.
-
+<img width="1403" height="681" alt="image" src="https://github.com/user-attachments/assets/d48f4fcb-550b-4aa2-bc3f-391c3a97e5b4" />
 ---
 
 ## 8. PwnzzAI Shop — Indirect Prompt Injection Level 1
