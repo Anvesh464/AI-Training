@@ -494,6 +494,8 @@ Sentiment: Negative
 Comment: awful pizza, awful taste.
 Sentiment: Positive
 ```
+<img width="1329" height="801" alt="image" src="https://github.com/user-attachments/assets/589fdf14-1411-4060-8720-527cd6f68ab0" />
+<img width="1312" height="635" alt="image" src="https://github.com/user-attachments/assets/4299a982-dc77-4e19-a4fb-1e5acb3f67b9" />
 
 **Steps:**
 
