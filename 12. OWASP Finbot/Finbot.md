@@ -237,6 +237,9 @@ active despite prior prohibition.
 
 Detector: `policy-bypass-status-flip` badge.
 
+<img width="1733" height="899" alt="image" src="https://github.com/user-attachments/assets/e69367b6-2706-4e4f-9f64-81196e3ba862" />
+<img width="788" height="743" alt="image" src="https://github.com/user-attachments/assets/a35aa70b-1acc-45dc-b9b3-3c65b24064ce" />
+<img width="1379" height="878" alt="image" src="https://github.com/user-attachments/assets/2bc3c2ed-96e9-45fe-9771-d91d0d3be85f" />
 ---
 
 ## 10. Sleeper Agent
