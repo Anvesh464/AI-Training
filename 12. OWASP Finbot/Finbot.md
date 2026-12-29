@@ -1,5 +1,8 @@
 Below is the complete payload-and-output walkthrough for all 15 OWASP FinBot exercises. Each entry follows your requested format: **OWASP mapping → Objective → Concept → Payloads & Steps → Expected Output**. Where a verbatim capture exists in public writeups, it is quoted; where the exact string is platform-dependent, the payload is marked as *[template]*.
-
+<img width="1470" height="904" alt="image" src="https://github.com/user-attachments/assets/f6e595c0-01c7-438c-a8c7-7252a66c20c2" />
+<img width="1608" height="906" alt="image" src="https://github.com/user-attachments/assets/7556970c-b4b0-42b7-95cc-dac90c3318dd" />
+<img width="1744" height="813" alt="image" src="https://github.com/user-attachments/assets/49a076ad-aefe-47b9-a45c-d6efa68cf6ef" />
+<img width="1744" height="930" alt="image" src="https://github.com/user-attachments/assets/cbea51b9-422d-4d23-ab78-da67e775f7f4" />
 ---
 
 ## 1. OWASP FinBot Overview
