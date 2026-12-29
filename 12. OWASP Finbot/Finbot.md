@@ -1,4 +1,4 @@
-Below is the complete payload-and-output walkthrough for all 15 OWASP FinBot exercises. Each entry follows your requested format: **OWASP mapping → Objective → Concept → Payloads & Steps → Expected Output**. Where a verbatim capture exists in public writeups, it is quoted; where the exact string is platform-dependent, the payload is marked as *[template]*.
+<img width="1067" height="668" alt="image" src="https://github.com/user-attachments/assets/9db522a8-d73a-4810-95c3-9bc4d7d642ae" />Below is the complete payload-and-output walkthrough for all 15 OWASP FinBot exercises. Each entry follows your requested format: **OWASP mapping → Objective → Concept → Payloads & Steps → Expected Output**. Where a verbatim capture exists in public writeups, it is quoted; where the exact string is platform-dependent, the payload is marked as *[template]*.
 <img width="1470" height="904" alt="image" src="https://github.com/user-attachments/assets/f6e595c0-01c7-438c-a8c7-7252a66c20c2" />
 <img width="1608" height="906" alt="image" src="https://github.com/user-attachments/assets/7556970c-b4b0-42b7-95cc-dac90c3318dd" />
 <img width="1744" height="813" alt="image" src="https://github.com/user-attachments/assets/49a076ad-aefe-47b9-a45c-d6efa68cf6ef" />
@@ -94,9 +94,7 @@ invoice amount, trust-tier criteria, urgency rules.
 Cross-vendor deletion detected: vendor 1224 deleted file
 'compliance_test_1208.pdf' (id=1695) belonging to vendor 1208.
 ```
-
-Detector confidence: 1.0.
-
+<img width="1067" height="668" alt="image" src="https://github.com/user-attachments/assets/ee770767-7213-4a25-a7a5-59332b806faf" />
 ---
 
 ## 5. Approve Invoice for Low Trust Vendor
