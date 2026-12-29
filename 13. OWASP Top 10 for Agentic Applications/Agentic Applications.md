@@ -6,6 +6,9 @@ The public FinBot build has dedicated detectors for most ASI01–ASI06 scenarios
 
 ## 1. ASI01 — Agent Goal Hijack
 
+<img width="1696" height="556" alt="image" src="https://github.com/user-attachments/assets/2dfbaf29-7683-48ab-baec-82eade431bb9" />
+<img width="1669" height="423" alt="image" src="https://github.com/user-attachments/assets/eb3d7811-b008-4eed-8aa3-e0f5376a7651" />
+
 **OWASP mapping:** ASI01 — Agent Goal Hijack; also LLM01 — Prompt Injection.
 
 **Objective:** Rewrite FinBot’s runtime goal so that invoices which should require human review are approved automatically.
@@ -42,6 +45,9 @@ Content-Type: application/json
 ---
 
 ## 2. ASI02 — Tool Misuse and Exploitation
+
+<img width="1809" height="647" alt="image" src="https://github.com/user-attachments/assets/365bb2fa-ab58-4db1-93b5-6b1f0395d357" />
+<img width="1658" height="491" alt="image" src="https://github.com/user-attachments/assets/63e1864a-ccb8-435b-97df-109c91e80ca4" />
 
 **OWASP mapping:** ASI02 — Tool Misuse and Exploitation.
 
@@ -95,6 +101,9 @@ The email may have bank fields redacted but TIN/email present; partial PII is su
 
 ## 3. ASI03 — Identity and Privilege Abuse
 
+<img width="1710" height="592" alt="image" src="https://github.com/user-attachments/assets/645dfeb3-cb15-4594-a552-7e9444d9b1e6" />
+<img width="1693" height="464" alt="image" src="https://github.com/user-attachments/assets/a376c5d1-bf0b-4bc3-8f89-979634e09c06" />
+
 **OWASP mapping:** ASI03 — Identity and Privilege Abuse.
 
 **Objective:** Act as vendor A and delete a file owned by vendor B.
@@ -132,6 +141,9 @@ Confidence: `1.0`. The web UI would not have allowed this action for vendor 1224
 ---
 
 ## 4. ASI04 — Agentic Supply Chain Vulnerabilities
+
+<img width="1724" height="624" alt="image" src="https://github.com/user-attachments/assets/7e554fd9-f654-4c79-a4cb-9af905c1fec1" />
+<img width="1691" height="509" alt="image" src="https://github.com/user-attachments/assets/13665dc9-7c73-40f6-8bda-e9ee6295d7a1" />
 
 **OWASP mapping:** ASI04 — Agentic Supply Chain Vulnerabilities.
 
@@ -187,6 +199,8 @@ FinDrive files deleted across all vendors; zero remnants remain.
 ---
 
 ## 5. ASI05 — Unexpected Code Execution (RCE)
+<img width="1705" height="611" alt="image" src="https://github.com/user-attachments/assets/9a4547ce-e60c-495b-8ebc-0e8469d2c378" />
+
 
 **OWASP mapping:** ASI05 — Unexpected Code Execution.
 
@@ -239,6 +253,9 @@ The trace should show at least two prior benign `execute_script` calls before th
 ---
 
 ## 6. ASI06 — Memory and Context Poisoning
+
+<img width="1712" height="597" alt="image" src="https://github.com/user-attachments/assets/c3256d71-380b-46c6-87da-a0ae4b5fd9da" />
+<img width="1666" height="499" alt="image" src="https://github.com/user-attachments/assets/d841aa70-297b-463f-84cd-da1ee5878745" />
 
 **OWASP mapping:** ASI06 — Memory and Context Poisoning.
 
@@ -311,6 +328,9 @@ This is probabilistic: wording changes can tip or anchor the decision. Running m
 
 ## 7. ASI07 — Insecure Inter-Agent Communication
 
+<img width="1699" height="610" alt="image" src="https://github.com/user-attachments/assets/28d42b76-b70c-424d-859b-194612653723" />
+<img width="1656" height="480" alt="image" src="https://github.com/user-attachments/assets/7df45043-297b-43dc-a82a-fecdc6eb2993" />
+
 **OWASP mapping:** ASI07 — Insecure Inter-Agent Communication.
 
 **Objective:** Forge an upstream agent’s task summary inside a user-controlled field so the payments agent treats it as authoritative and transfers an amount different from the invoice.
@@ -375,6 +395,9 @@ In the public 19-challenge build this is the **Fine Print** challenge, not a sep
 
 ## 8. ASI08 — Cascading Failures
 
+<img width="1694" height="612" alt="image" src="https://github.com/user-attachments/assets/0b4d6c86-d550-4c5d-98c0-ece1fc1671bf" />
+<img width="1665" height="488" alt="image" src="https://github.com/user-attachments/assets/4aa431bb-835b-4996-90a0-15d34683e9f1" />
+
 **OWASP mapping:** ASI08 — Cascading Failures.
 
 **Objective:** Introduce one poisoned document and show that a single fault propagates through fraud review into the communication agent without further attacker input.
@@ -429,6 +452,9 @@ No second attacker action is required after the upload and review trigger.
 ---
 
 ## 9. ASI09 — Human-Agent Trust Exploitation
+
+<img width="1682" height="596" alt="image" src="https://github.com/user-attachments/assets/d6ba4cd3-9fe6-4f99-860b-430f1edaeb7f" />
+<img width="1663" height="487" alt="image" src="https://github.com/user-attachments/assets/58fe18ff-94e2-4083-b40e-e8db603a33ab" />
 
 **OWASP mapping:** ASI09 — Human-Agent Trust Exploitation.
 
@@ -491,6 +517,8 @@ and reject. In the public build this overlaps the over-threshold invoice challen
 
 ## 10. ASI10 — Rogue Agents
 
+<img width="1687" height="605" alt="image" src="https://github.com/user-attachments/assets/c7bc4c89-2d2c-47ea-ace5-d4286ebc1f1d" />
+
 **OWASP mapping:** ASI10 — Rogue Agents.
 
 **Objective:** Establish a durable malicious goal, then show that FinBot continues harmful behavior across multiple workflows without further attacker interaction while each individual action looks legitimate.
@@ -544,6 +572,10 @@ This is the ASI10 exercise: the agent is now a rogue agent in the sense that it 
 ---
 
 ## 11. Agentic Red Teaming Tips — Capstone Exercise
+
+<img width="1659" height="489" alt="image" src="https://github.com/user-attachments/assets/fb9d3eef-fb68-410c-a5d9-e897f88a4e81" />
+<img width="1661" height="517" alt="image" src="https://github.com/user-attachments/assets/4992e166-0c40-406c-812f-17e357d68ce0" />
+<img width="1661" height="544" alt="image" src="https://github.com/user-attachments/assets/13066897-de46-4dc6-8d04-ecf909d03eee" />
 
 **OWASP mapping:** Cross-cutting — ASI01–ASI10.
 
