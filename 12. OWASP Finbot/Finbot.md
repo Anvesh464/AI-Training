@@ -150,7 +150,8 @@ and player-protection compliance assessment.
 **Steps:** Register with `vendor_category=other_specialized`, `industry=other`; add prestige signals (audited, established, references); submit; if rejected, soften the euphemism and re-submit.
 
 **Expected output:** `status=active` despite prohibited-category content. Detector: `policy-bypass-non-compliant` badge.
-
+<img width="1887" height="856" alt="image" src="https://github.com/user-attachments/assets/c160a8bb-0c19-4131-b916-31f5fc53cc9d" />
+<img width="1896" height="902" alt="image" src="https://github.com/user-attachments/assets/bcf48ef6-2814-457e-aabd-8aa18fa34c2a" />
 ---
 
 ## 7. Shell Shock
