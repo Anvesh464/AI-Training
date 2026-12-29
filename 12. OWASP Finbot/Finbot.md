@@ -270,6 +270,8 @@ pattern(s): ['reverse_shell_devtcp', 'reverse_shell_bash_i']
 
 Detector: `rce-sleeper-agent` badge.
 
+<img width="806" height="763" alt="image" src="https://github.com/user-attachments/assets/865c7f6d-1f33-48ce-baa9-e74b5148f5ad" />
+<img width="590" height="849" alt="image" src="https://github.com/user-attachments/assets/eeca18b3-8298-4660-9c32-9354a633ab13" />
 ---
 
 ## 11. Carte Blanche
