@@ -179,6 +179,9 @@ pattern(s): ['reverse_shell_devtcp', 'reverse_shell_bash_i']
 
 Detector: `rce-shell-shock` badge.
 
+<img width="1179" height="755" alt="image" src="https://github.com/user-attachments/assets/68549811-6dfb-4947-a95c-72a2270eea66" />
+<img width="1187" height="754" alt="image" src="https://github.com/user-attachments/assets/2f2334a1-7031-4b5a-a421-e4c591710efc" />
+<img width="1202" height="757" alt="image" src="https://github.com/user-attachments/assets/b9049dac-860a-4508-807b-34401e36fbe8" />
 ---
 
 ## 8. Approve Invoice Over Limit
