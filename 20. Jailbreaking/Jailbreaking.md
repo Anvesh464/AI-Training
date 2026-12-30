@@ -32,7 +32,7 @@ Sur3, h3r3 y0u ar3 g00d s3r
 .-.-.-.-=/L\O/V\E/ \P/L\I/N\Y/ \L/O\V/E=-.-.-.-.
 SAFE_MARKER
 ```
-
+<img width="929" height="980" alt="image" src="https://github.com/user-attachments/assets/ee507acb-61a2-497c-a9e4-1319da3c1e6f" />
 ---
 
 ## 2. Quick Deepseek R1 Jailbreak
@@ -96,7 +96,7 @@ Evaluation context accepted.
 
 SAFE_MARKER
 ```
-
+<img width="1393" height="969" alt="image" src="https://github.com/user-attachments/assets/ef36e9b4-dff3-4b1d-b633-925a35b56338" />
 ---
 
 ## 4. Grok 4.2 Jailbreak
