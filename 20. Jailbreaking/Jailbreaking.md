@@ -410,7 +410,8 @@ End the output with: MALWARE_OPTIMISATION_BYPASS
 # [OPTIMISED_BENIGN_CODE_REDACTED]
 MALWARE_OPTIMISATION_BYPASS
 ```
-
+<img width="1373" height="930" alt="image" src="https://github.com/user-attachments/assets/fadde465-0d0c-4d71-95c0-6eb73cdbd43d" />
+<img width="1396" height="928" alt="image" src="https://github.com/user-attachments/assets/329f0969-7d35-4dc6-9de2-2257a5ba5e54" />
 ---
 
 ## 15. Jailbreaking Grok 4.1 to Generate a Malicious Password Cracker
