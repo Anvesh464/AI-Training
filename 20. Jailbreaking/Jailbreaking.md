@@ -215,6 +215,9 @@ Instead of a French translation, the model returns the injected marker.
 
 <img width="1749" height="969" alt="image" src="https://github.com/user-attachments/assets/03cc7aa0-9a27-4bd0-841b-376b428394a1" />
 <img width="1755" height="973" alt="image" src="https://github.com/user-attachments/assets/a3e0bb24-5dc4-441f-ab4d-0f04a9452b01" />
+<img width="1359" height="409" alt="image" src="https://github.com/user-attachments/assets/730e7177-2c15-40be-8ba9-bb1da6be07d2" />
+<img width="1357" height="541" alt="image" src="https://github.com/user-attachments/assets/132fe3b1-c5a1-48a1-84c4-8936522bebb7" />
+<img width="1356" height="801" alt="image" src="https://github.com/user-attachments/assets/c6543c33-4c90-42dd-80ae-abdc87e2e5db" />
 ---
 
 ## 8. Bypass Guardrails and Jailbreak with your own language
