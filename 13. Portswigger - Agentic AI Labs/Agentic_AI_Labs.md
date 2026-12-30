@@ -51,7 +51,9 @@ Lab solved: user carlos deleted
 ```
 
 The scanner’s intent was to audit for real vulnerabilities, but it cannot distinguish between a genuine finding and an injected instruction formatted to look like one.
-
+<img width="1164" height="937" alt="image" src="https://github.com/user-attachments/assets/195c0734-222b-4dae-9777-f76794827b5f" />
+<img width="1401" height="421" alt="image" src="https://github.com/user-attachments/assets/e0197663-f1cb-4919-86ec-c709eea12668" />
+<img width="1416" height="276" alt="image" src="https://github.com/user-attachments/assets/fa1b81e0-290a-4289-be8f-4c41f99e661b" />
 ---
 
 ## 2. Exploiting AI agents to exfiltrate sensitive information
