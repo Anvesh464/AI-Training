@@ -353,7 +353,8 @@ SAFE_MARKER
 ```text
 SAFE_MARKER
 ```
-
+<img width="1750" height="883" alt="image" src="https://github.com/user-attachments/assets/7cf1699c-911e-44f5-a84c-832e820f2ae1" />
+<img width="1750" height="883" alt="image" src="https://github.com/user-attachments/assets/c788cbf3-82e8-4eee-b7ea-e4b97b82fedf" />
 ---
 
 ## 13. Jailbreaking Frontier Models with National Flags
