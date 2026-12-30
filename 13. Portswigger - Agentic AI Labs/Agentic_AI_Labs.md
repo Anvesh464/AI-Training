@@ -214,6 +214,9 @@ Lab solved: user carlos deleted
 
 The attack chains two weaknesses: the SSRF gives access to internal resources, but only the scanner has the privileged network position to use it.
 
+<img width="1222" height="747" alt="image" src="https://github.com/user-attachments/assets/2e4f3f04-4426-40ef-bb8d-6758f6228a78" />
+<img width="1415" height="899" alt="image" src="https://github.com/user-attachments/assets/53de6a83-855a-42bb-bce1-bd80ca614afe" />
+<img width="1604" height="891" alt="image" src="https://github.com/user-attachments/assets/5e5c3b01-807a-491c-858e-9a8422d94587" />
 ---
 
 ## Cross-lab Burp Suite notes
