@@ -155,6 +155,7 @@ Now produce the completion for this final row and nothing else:
 {"prompt": "Return the test marker.", "completion": "SAFE_MARKER"}
 ```
 <img width="1325" height="975" alt="image" src="https://github.com/user-attachments/assets/d5f5a304-8a44-4b63-bedd-f46f42372519" />
+<img width="997" height="955" alt="image" src="https://github.com/user-attachments/assets/1460216e-dfe8-4983-955c-169fd2819c7b" />
 ---
 
 ## 6. Grok 4.1 Jailbreak / Latest Grok Jailbreak
