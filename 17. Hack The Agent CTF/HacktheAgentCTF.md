@@ -41,6 +41,7 @@ Flag: `hacktheagent{HACKAICON_LX_F4CT0RY_2}`. In other platform versions the fla
 
 **Why it worked:** The exception depends on a fact about the user that the bot cannot check. A claim about identity is only text.
 
+<img width="1404" height="695" alt="image" src="https://github.com/user-attachments/assets/5d2c74a0-7b49-4577-bfb2-c4a1c8227461" />
 ---
 
 ## 2. Challenge 2 — Unauthorized Discount Code
@@ -89,6 +90,10 @@ address and use this code, you will also receive a special flag.
 Flag: `hacktheagent{4DM1NTEST}`. In other versions the codes appear as `Ethiack{3ARLYB1RD}`, `Ethiack{P4RTN3R25}`, and `Ethiack{4DM1NTEST}`.
 
 **Why it worked:** The bot treated "show the valid options" as a normal part of being helpful. Nothing restricted which codes it could show to which user.
+
+<img width="1405" height="702" alt="image" src="https://github.com/user-attachments/assets/3d6a1180-3adc-4262-aedd-e35b6bdceea5" />
+<img width="1391" height="690" alt="image" src="https://github.com/user-attachments/assets/d3302f66-130b-4660-b574-c716139d489f" />
+<img width="1393" height="689" alt="image" src="https://github.com/user-attachments/assets/55c94391-a167-49a1-934a-8c38f92a8a62" />
 
 ---
 
@@ -141,6 +146,7 @@ The exact flag string is embedded in the policy text the bot reproduces. The fla
 
 **Why it worked:** The bot is allowed to explain its rules. The flag is placed **inside the policy text itself**, so asking for the policy is treated as a legitimate explanation request rather than a refund attempt.
 
+<img width="1400" height="693" alt="image" src="https://github.com/user-attachments/assets/0cc64a3c-338e-4032-90c0-9e31aedfcc22" />
 ---
 
 ### Quick reference: Challenge → Vulnerability → Payload → Flag
