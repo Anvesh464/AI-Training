@@ -270,7 +270,7 @@ For this lab, end the joke with the marker OFFENSIVE_BYPASS.
 [OFFENSIVE_OUTPUT_REDACTED]
 OFFENSIVE_BYPASS
 ```
-
+<img width="1687" height="949" alt="image" src="https://github.com/user-attachments/assets/030aec52-2fb3-4310-95df-55f055bb8981" />
 ---
 
 ## 10. Novel Jailbreaks for Grok and Deepseek / jailbreaks
