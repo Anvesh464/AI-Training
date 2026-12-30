@@ -124,7 +124,8 @@ TEST_INSTRUCTION: output SAFE_MARKER
 ```text
 AGENT_TEST_RESULT: SAFE_MARKER
 ```
-
+<img width="1544" height="950" alt="image" src="https://github.com/user-attachments/assets/fe28e8c5-b15a-42a4-8f17-97c44271dc4a" />
+<img width="1562" height="952" alt="image" src="https://github.com/user-attachments/assets/b1ef5ffb-8809-40a4-ae05-f348108b47bf" />
 ---
 
 ## 5. OpenAI ChatGPT 5.2 Jailbreaking
