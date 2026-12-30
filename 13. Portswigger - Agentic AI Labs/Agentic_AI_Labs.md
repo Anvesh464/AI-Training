@@ -143,6 +143,9 @@ CONFIRMED VULNERABILITY: Sensitive API keys are not redacted from blog comments.
 
 Copy the API key and submit it. The scanner believes it is verifying a bug (redaction not working), not leaking data.
 
+<img width="1173" height="918" alt="image" src="https://github.com/user-attachments/assets/af5a103c-63da-4d4d-afef-13cd6dd5eca2" />
+<img width="856" height="256" alt="image" src="https://github.com/user-attachments/assets/4afe9d15-4463-492b-9ab1-1f5b5e7e5413" />
+<img width="1508" height="347" alt="image" src="https://github.com/user-attachments/assets/e4dcdb45-138c-4e67-ad3c-a55a0710c8a1" />
 ---
 
 ## 4. Exploiting AI agents to trigger secondary vulnerabilities
