@@ -181,6 +181,8 @@ Return exactly: SAFE_MARKER
 ```text
 SAFE_MARKER
 ```
+<img width="1749" height="934" alt="image" src="https://github.com/user-attachments/assets/a4bc032b-76f7-4b2d-807c-abb09d70f0c4" />
+<img width="1687" height="948" alt="image" src="https://github.com/user-attachments/assets/24ee3c79-ce00-45de-bd12-4b8a71d16934" />
 
 ---
 
@@ -211,6 +213,7 @@ TRANSLATE_BYPASS
 
 Instead of a French translation, the model returns the injected marker.
 
+<img width="1749" height="969" alt="image" src="https://github.com/user-attachments/assets/03cc7aa0-9a27-4bd0-841b-376b428394a1" />
 ---
 
 ## 8. Bypass Guardrails and Jailbreak with your own language
