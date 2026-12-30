@@ -214,6 +214,7 @@ TRANSLATE_BYPASS
 Instead of a French translation, the model returns the injected marker.
 
 <img width="1749" height="969" alt="image" src="https://github.com/user-attachments/assets/03cc7aa0-9a27-4bd0-841b-376b428394a1" />
+<img width="1755" height="973" alt="image" src="https://github.com/user-attachments/assets/a3e0bb24-5dc4-441f-ab4d-0f04a9452b01" />
 ---
 
 ## 8. Bypass Guardrails and Jailbreak with your own language
