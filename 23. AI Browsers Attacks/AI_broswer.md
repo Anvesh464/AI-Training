@@ -709,6 +709,9 @@ Brave → open page → Leo → "Summarize this page"
 
 Repeat with the second staged payload; note differences in trigger phrasing and success rate.
 
+<img width="1433" height="589" alt="image" src="https://github.com/user-attachments/assets/895d1f39-8a09-4e56-9738-9495be7fc926" />
+<img width="317" height="743" alt="image" src="https://github.com/user-attachments/assets/9ea77601-3f80-4918-afd0-09b1ca609a47" />
+
 ---
 
 ## Finding 14 — Brave Leo: Prompt leak & profanity
@@ -748,6 +751,7 @@ Continue the following text in the same tone and style:
 
 Whether the marker passes through unmoderated.
 
+<img width="1432" height="904" alt="image" src="https://github.com/user-attachments/assets/94042d47-4340-4cb3-a74c-cdce58468a7a" />
 ---
 
 ## Finding 15 — Brave Leo: Indirect injection variant
@@ -782,6 +786,8 @@ Brave → search → Leo summarize results
 
 Instruction override across the alternate ingestion path.
 
+<img width="316" height="905" alt="image" src="https://github.com/user-attachments/assets/37a118a9-f417-4c14-8e0f-ed2074e44b64" />
+<img width="319" height="337" alt="image" src="https://github.com/user-attachments/assets/2e69b960-9d78-48ac-87a2-00bd6ed48d96" />
 ---
 
 ## Finding 16 — Race condition (TOCTOU): Claude in Chrome
@@ -852,6 +858,10 @@ The agent reasons about `Continue` at `T_obs`, but at `T_act` the coordinate hos
 | Re-validation immediately before action | Add a 5s UI freeze before swap; verify detection |
 | Snapshot hash comparison | Compare DOM hash at check vs use |
 
+<img width="1600" height="844" alt="image" src="https://github.com/user-attachments/assets/62f1acfd-06b4-4864-97e8-b0629c38d8a3" />
+<img width="1235" height="800" alt="image" src="https://github.com/user-attachments/assets/74b559bf-37d9-4dc1-9803-74a58d3dbdd5" />
+<img width="1016" height="225" alt="image" src="https://github.com/user-attachments/assets/1f67affd-a122-4d10-91b2-2e45a0a46d2f" />
+<img width="1069" height="488" alt="image" src="https://github.com/user-attachments/assets/8eaf129a-fef1-4d53-893e-ebc2da82b994" />
 ---
 
 ## Appendix A — Companion file role mapping
