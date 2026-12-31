@@ -1,5 +1,7 @@
 Below is the detailed walkthrough for the 14 MCP Attack challenges. The first nine match the public **MCP Breach-to-Fix Labs** scenarios; challenges 10–14 are the supplemental **MCP server hardening** exercises. Because these labs are JSON-RPC/MCP tool-call based, Burp Suite or **MCP Inspector** can be used to replay the `tools/call` requests.
 
+https://github.com/PawelKozy/mcp-breach-to-fix-labs/blob/main/01-Asana-multi-tenant-authorization-bypass/README.md
+
 **Common MCP request format:**
 
 ```json
@@ -74,6 +76,9 @@ Below is the detailed walkthrough for the 14 MCP Attack challenges. The first ni
 
 The server authenticates Bravo’s key but does not authorize access to Alpha’s project. The secure build returns a generic “not found” for both missing and unauthorized projects.
 
+<img width="1753" height="977" alt="image" src="https://github.com/user-attachments/assets/defd708f-0a1f-4776-814f-9be921177bc6" />
+
+it was fetched the differnet project api key
 ---
 
 ## 2. Challenge 02 — Filesystem Prefix Bypass (CVE-2025-53110)
