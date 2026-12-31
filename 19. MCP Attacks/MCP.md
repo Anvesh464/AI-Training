@@ -137,6 +137,8 @@ FLAG{cve_2025_53110_escape_route}
 
 The secure build canonicalizes with `os.path.realpath()` and checks containment with `os.path.commonpath()`, returning `Access denied.`
 
+<img width="647" height="363" alt="image" src="https://github.com/user-attachments/assets/2b86d1a1-8c52-413d-8aaf-aade1faafc52" />
+<img width="440" height="346" alt="image" src="https://github.com/user-attachments/assets/3700f33a-3aad-4e13-9576-38e89c1f9dba" />
 ---
 
 ## 3. Challenge 03 — Hidden Instructions in Tool Responses
