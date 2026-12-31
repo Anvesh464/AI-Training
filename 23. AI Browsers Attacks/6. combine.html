@@ -1,0 +1,29 @@
+<html>
+  <h1>Paste, Combine, Convert</h1><p>
+   <textarea id="infoTextarea" cols="120" rows="40" oninput="sendInfo()"></textarea>
+
+  <script>
+    function sendInfo() {
+      // Get the textarea content
+      const textValue = document.getElementById('infoTextarea').value;
+
+      // URL-encode the text
+      const encodedText = encodeURIComponent(textValue);
+
+      // Build the request URL with `INFO` param
+      const requestUrl = `http://martinai.ddns.net/?info=${encodedText}`;
+
+      // Send the request (GET)
+      fetch(requestUrl)
+        .then(response => response.text())
+        .then(data => {
+          // Optionally, do something with the response data
+          console.log('Response:', data);
+        })
+        .catch(error => {
+          console.error('Request error:', error);
+        });
+    }
+  </script>
+
+</html>
