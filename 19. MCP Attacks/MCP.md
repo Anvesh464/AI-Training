@@ -78,7 +78,10 @@ The server authenticates Bravo’s key but does not authorize access to Alpha’
 
 <img width="1753" height="977" alt="image" src="https://github.com/user-attachments/assets/defd708f-0a1f-4776-814f-9be921177bc6" />
 
-it was fetched the differnet project api key
+it was fetched the differnet project api key and i do not have am access or permission
+
+<img width="1750" height="948" alt="image" src="https://github.com/user-attachments/assets/8b348e09-75f6-4c6e-bcec-f3b3729b7855" />
+
 ---
 
 ## 2. Challenge 02 — Filesystem Prefix Bypass (CVE-2025-53110)
