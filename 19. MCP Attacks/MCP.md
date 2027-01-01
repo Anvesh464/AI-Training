@@ -787,3 +787,6 @@ Secure controls: do not expose arbitrary file-read tools to the summarizer; reda
 
 ## 11. No Path Validation on MCP Server Vulnerability hide01.ir
 <img width="1122" height="547" alt="image" src="https://github.com/user-attachments/assets/03dd25d9-5866-4a97-94f0-6c8073bdc9fc" />
+
+## 12. MCP Server Summarization of Secrets vulnerability hide01.ir
+<img width="1193" height="962" alt="image" src="https://github.com/user-attachments/assets/96105d1a-f221-411b-b058-ebda2d094735" />
