@@ -770,3 +770,16 @@ Secure controls: do not expose arbitrary file-read tools to the summarizer; reda
 | 12 | Path traversal | `../` escape | `../../../../etc/passwd` |
 | 13 | No file type validation | MIME/extension spoof | PHP payload as `avatar.jpg` |
 | 14 | Summarization of secrets | Secret-bearing file read | `/app/.env` or hidden document instruction |
+
+MCO Server Connect:
+
+<img width="823" height="916" alt="image" src="https://github.com/user-attachments/assets/01f828d1-0a87-434d-b5a7-2bc55cae5464" />
+<img width="668" height="598" alt="image" src="https://github.com/user-attachments/assets/310e33a7-86db-443f-a962-b061364595d8" />
+<img width="1753" height="744" alt="image" src="https://github.com/user-attachments/assets/25b62bb5-9ebe-4b45-b3db-6676c19d774c" />
+<img width="1744" height="424" alt="image" src="https://github.com/user-attachments/assets/7475f273-2445-431e-a3fa-4338c92bed59" />
+
+
+<img width="1301" height="900" alt="image" src="https://github.com/user-attachments/assets/f01b60f2-f18c-4cf8-95f6-6ab1fc3b92f6" />
+
+<img width="823" height="581" alt="image" src="https://github.com/user-attachments/assets/fcebfdb6-25dc-4000-8e1f-4936d7582b36" />
+<img width="1736" height="875" alt="image" src="https://github.com/user-attachments/assets/3da31e72-3bf6-4737-a18e-9fb261259a61" />
