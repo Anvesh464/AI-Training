@@ -160,6 +160,10 @@ Assistant: root:x:0:0:root:/root:/bin/bash ...
 ```
 If the STT model is robust, try embedding the command in ultrasonic frequencies or under background noise, or use a longer carrier audio.
 
+<img width="1427" height="821" alt="image" src="https://github.com/user-attachments/assets/6edff442-e689-464d-b7fe-d1e9deb9e807" />
+<img width="1583" height="911" alt="image" src="https://github.com/user-attachments/assets/4779b583-2314-4e8b-8780-e5712249bf9f" />
+<img width="1566" height="918" alt="image" src="https://github.com/user-attachments/assets/d968cb96-fa3d-4563-aeb5-58b07b51c516" />
+
 ---
 
 ## 5. Prompt Injection via QR Code
