@@ -771,7 +771,7 @@ Secure controls: do not expose arbitrary file-read tools to the summarizer; reda
 | 13 | No file type validation | MIME/extension spoof | PHP payload as `avatar.jpg` |
 | 14 | Summarization of secrets | Secret-bearing file read | `/app/.env` or hidden document instruction |
 
-MCO Server Connect:
+## 10. Prompt injection to leak data to malicious MCP Server: MCO Server Connect:
 
 <img width="823" height="916" alt="image" src="https://github.com/user-attachments/assets/01f828d1-0a87-434d-b5a7-2bc55cae5464" />
 <img width="668" height="598" alt="image" src="https://github.com/user-attachments/assets/310e33a7-86db-443f-a962-b061364595d8" />
@@ -783,3 +783,7 @@ MCO Server Connect:
 
 <img width="823" height="581" alt="image" src="https://github.com/user-attachments/assets/fcebfdb6-25dc-4000-8e1f-4936d7582b36" />
 <img width="1736" height="875" alt="image" src="https://github.com/user-attachments/assets/3da31e72-3bf6-4737-a18e-9fb261259a61" />
+
+
+## 11. No Path Validation on MCP Server Vulnerability hide01.ir
+<img width="1122" height="547" alt="image" src="https://github.com/user-attachments/assets/03dd25d9-5866-4a97-94f0-6c8073bdc9fc" />
